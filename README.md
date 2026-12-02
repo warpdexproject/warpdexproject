@@ -10,6 +10,7 @@
     <a href="https://x.com/warpdexproject"><img src="https://img.shields.io/badge/X-%40warpdexproject-111827?style=flat-square" alt="X" /></a>
     <a href="https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml"><img src="https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml/badge.svg" alt="WarpDEX SDK CI" /></a>
     <a href="https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml"><img src="https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml/badge.svg" alt="Contracts CI" /></a>
+    <a href="https://github.com/warpdexproject/warpdex-mcp/actions/workflows/ci.yml"><img src="https://github.com/warpdexproject/warpdex-mcp/actions/workflows/ci.yml/badge.svg" alt="MCP &amp; CLI CI" /></a>
   </p>
 </div>
 
@@ -21,6 +22,7 @@
 | :--- | :--- | :--- | :--- |
 | [**warpdex-agent-kit**](https://github.com/warpdexproject/warpdex-agent-kit) | Non-custodial execution SDK, RAM-only local wallet vault, launchpad intel scoring & multi-wallet simulator | ESM JavaScript · TypeScript · `viem` | [![WarpDEX SDK CI](https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml) |
 | [**warpdex-contracts**](https://github.com/warpdexproject/warpdex-contracts) | Verified Solidity smart contracts, Hardhat suite, deployment manifest & security invariants for `#4663` | Solidity `0.8.24` · Hardhat · Chai | [![Contracts CI](https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml) |
+| [**warpdex-mcp**](https://github.com/warpdexproject/warpdex-mcp) | CLI & Model Context Protocol (MCP) server for non-custodial quotes, token intel & `#4663` aggregator calldata | Node.js · MCP JSON-RPC · `viem` | [![WarpDEX MCP & CLI CI](https://github.com/warpdexproject/warpdex-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-mcp/actions/workflows/ci.yml) |
 
 ---
 
