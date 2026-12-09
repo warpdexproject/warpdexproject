@@ -21,7 +21,7 @@
 
 | Repository | Purpose | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| [**warpdex-agent-kit**](https://github.com/warpdexproject/warpdex-agent-kit) | Non-custodial execution SDK, RAM-only local wallet vault, launchpad intel scoring & multi-wallet simulator | ESM JavaScript · TypeScript · `viem` | [![WarpDEX SDK CI](https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml) |
+| [**warpdex-agent-kit**](https://github.com/warpdexproject/warpdex-agent-kit) | Non-custodial execution SDK, RAM-only local wallet vault, Bot Terminal / Dev Snipe / Dip Intercept precision engines & 5-wallet fleet | ESM JavaScript · TypeScript · `viem` | [![WarpDEX SDK CI](https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-agent-kit/actions/workflows/ci.yml) |
 | [**warpdex-contracts**](https://github.com/warpdexproject/warpdex-contracts) | Verified Solidity smart contracts, Hardhat suite, deployment manifest & security invariants for `#4663` | Solidity `0.8.24` · Hardhat · Chai | [![Contracts CI](https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-contracts/actions/workflows/ci.yml) |
 | [**warpdex-mcp**](https://github.com/warpdexproject/warpdex-mcp) | CLI & MCP server for quotes, token intel & `#4663` calldata · Hosted Remote MCP: `https://warpdex.site/mcp` | Node.js · MCP JSON-RPC · `viem` | [![WarpDEX MCP & CLI CI](https://github.com/warpdexproject/warpdex-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/warpdexproject/warpdex-mcp/actions/workflows/ci.yml) |
 
